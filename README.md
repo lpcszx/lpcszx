@@ -1,9 +1,9 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:5865F2&height=180&animation=twinkling&section=header&text=Lucas%20Prince%20C.%20de%20Souza&fontSize=34&fontColor=e6edf3&fontAlignY=36&desc=Software%20Development%20%C2%B7%20Discord%20Bots%20%C2%B7%20Digital%20Projects&descSize=14&descAlignY=56&descColor=8b949e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:000000,100:000000&height=180&animation=twinkling&section=header&text=Lucas%20Prince%20C.%20de%20Souza&fontSize=34&fontColor=ffffff&fontAlignY=36&desc=Software%20Development%20%C2%B7%20Discord%20Bots%20%C2%B7%20Digital%20Projects&descSize=14&descAlignY=56&descColor=aaaaaa" width="100%" />
 
 <a href="https://github.com/lpcszx">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+Discord+bots;Python+%26+JavaScript+development;Creator+of+Kataka;Turning+ideas+into+projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=620&lines=Building+Discord+bots;Python+%26+JavaScript+development;Creator+of+Kataka;Turning+ideas+into+projects" />
 </a>
 
 ![Brazil](https://img.shields.io/badge/Brasil-0d1117?style=flat-square&logo=googlemaps&logoColor=34A853)
